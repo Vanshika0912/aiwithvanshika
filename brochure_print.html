@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI With Vanshika – 9-Month Comprehensive AI, ML & Agentic Systems Curriculum Brochure</title>
+    <style>
+        @page {
+            size: A4 portrait;
+            margin: 10mm 12mm 12mm 12mm;
+            @bottom-right {
+                content: counter(page);
+            }
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: #1e293b;
+            background-color: #ffffff;
+            line-height: 1.45;
+            font-size: 9.5pt;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .page {
+            page-break-after: always;
+            position: relative;
+            background: #ffffff;
+            padding: 10px 4px;
+            min-height: 270mm;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .page:last-child {
+            page-break-after: avoid;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            color: #0f172a;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        p {
+            color: #334155;
+        }
+
+        /* Page Headers & Footers */
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 8px;
+            margin-bottom: 14px;
+            border-bottom: 1.5px solid #e2e8f0;
+            font-size: 8pt;
+            color: #64748b;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .page-header .brand {
+            color: #4f46e5;
+            font-weight: 800;
+            font-size: 8.5pt;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .page-footer {
+            margin-top: 14px;
+            padding-top: 8px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 7.5pt;
+            color: #64748b;
+        }
+
+        .page-footer a {
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Cover Page Styling */
+        .cover-wrap {
+            padding: 20px 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .cover-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #eef2ff;
+            color: #4338ca;
+            padding: 5px 14px;
+            border-radius: 9999px;
+            font-size: 8.5pt;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            border: 1px solid #c7d2fe;
+            margin-bottom: 16px;
+        }
+
+        .cover-title {
+            font-size: 26pt;
+            font-weight: 900;
+            color: #0f172a;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+        }
+
+        .cover-title span {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .cover-sub {
+            font-size: 11.5pt;
+            color: #475569;
+            line-height: 1.5;
+            margin-bottom: 24px;
+            max-width: 90%;
+        }
+
+        .program-highlights {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .highlight-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .highlight-card .num {
+            font-size: 16pt;
+            font-weight: 800;
+            color: #4f46e5;
+            margin-bottom: 2px;
+        }
+
+        .highlight-card .lbl {
+            font-size: 7.5pt;
+            font-weight: 700;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .curriculum-phases-preview {
+            background: linear-gradient(135deg, #0b1224 0%, #171d3d 100%);
+            color: #ffffff;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.2);
+        }
+
+        .preview-heading {
+            font-size: 11pt;
+            font-weight: 700;
+            color: #e2e8f0;
+            margin-bottom: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .preview-item {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 10px;
+            padding: 10px 14px;
+        }
+
+        .preview-item .phase-tag {
+            font-size: 7pt;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: #818cf8;
+            letter-spacing: 0.05em;
+        }
+
+        .preview-item .phase-name {
+            font-size: 9.5pt;
+            font-weight: 700;
+            color: #ffffff;
+            margin: 2px 0;
+        }
+
+        .preview-item .phase-desc {
+            font-size: 8pt;
+            color: #94a3b8;
+            line-height: 1.35;
+        }
+
+        /* Pillars row */
+        .pillars-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .pillar-box {
+            border-left: 3px solid #4f46e5;
+            padding-left: 10px;
+        }
+
+        .pillar-box h4 {
+            font-size: 9pt;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 2px;
+        }
+
+        .pillar-box p {
+            font-size: 8pt;
+            color: #64748b;
+            line-height: 1.35;
+        }
+
+        /* Month Module Cards */
+        .module-card {
+            background: #ffffff;
+            border: 1.2px solid #e2e8f0;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            page-break-inside: avoid;
+        }
+
+        .module-header {
+            background: #f8fafc;
+            padding: 9px 14px;
+            border-bottom: 1.2px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .module-header .title-wrap {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .month-pill {
+            background: #4f46e5;
+            color: #ffffff;
+            font-size: 7.5pt;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border-radius: 6px;
+            letter-spacing: 0.04em;
+        }
+
+        .module-title {
+            font-size: 10pt;
+            font-weight: 800;
+            color: #0f172a;
+        }
+
+        .module-weeks-badge {
+            font-size: 7.5pt;
+            font-weight: 600;
+            color: #64748b;
+            background: #e2e8f0;
+            padding: 2px 7px;
+            border-radius: 9999px;
+        }
+
+        .module-body {
+            padding: 12px 14px;
+        }
+
+        .weeks-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px 14px;
+            margin-bottom: 10px;
+        }
+
+        .week-item {
+            font-size: 8.5pt;
+            color: #334155;
+            line-height: 1.35;
+            position: relative;
+            padding-left: 14px;
+        }
+
+        .week-item::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #6366f1;
+            font-weight: bold;
+            font-size: 11pt;
+            line-height: 1;
+        }
+
+        .week-item strong {
+            color: #0f172a;
+            font-weight: 700;
+        }
+
+        .module-project {
+            background: #f0fdf4;
+            border: 1px dashed #86efac;
+            border-radius: 8px;
+            padding: 8px 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .module-project .proj-title {
+            font-size: 8.5pt;
+            font-weight: 700;
+            color: #166534;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .module-project .proj-desc {
+            font-size: 8pt;
+            color: #15803d;
+        }
+
+        .tech-pill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .tech-pill {
+            font-size: 7pt;
+            font-weight: 700;
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        /* Tech Ecosystem Matrix */
+        .tech-matrix {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .tech-category {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        .tech-category h4 {
+            font-size: 8.5pt;
+            font-weight: 800;
+            color: #4338ca;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .tech-category .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .tech-badge {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            padding: 3px 7px;
+            border-radius: 6px;
+            font-size: 7.5pt;
+            font-weight: 600;
+            color: #1e293b;
+        }
+
+        /* Capstone & Projects Table */
+        .projects-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 8pt;
+            margin-top: 10px;
+            margin-bottom: 16px;
+        }
+
+        .projects-table th {
+            background: #f1f5f9;
+            color: #0f172a;
+            text-align: left;
+            padding: 7px 10px;
+            font-weight: 800;
+            border-bottom: 1.5px solid #cbd5e1;
+            text-transform: uppercase;
+            font-size: 7pt;
+            letter-spacing: 0.04em;
+        }
+
+        .projects-table td {
+            padding: 7px 10px;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
+        }
+
+        .projects-table tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .projects-table .p-num {
+            font-weight: 800;
+            color: #4f46e5;
+            white-space: nowrap;
+        }
+
+        .projects-table .p-name {
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .projects-table .p-desc {
+            color: #475569;
+            font-size: 7.5pt;
+            margin-top: 1px;
+        }
+
+        .projects-table .p-tech {
+            font-family: ui-monospace, Menlo, Consolas, monospace;
+            font-size: 7pt;
+            color: #4338ca;
+            background: #eef2ff;
+            padding: 2px 5px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        /* Mentor Profile Section */
+        .mentor-box {
+            background: #f8fafc;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 16px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+
+        .mentor-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            flex-shrink: 0;
+        }
+
+        .mentor-info h3 {
+            font-size: 12pt;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 2px;
+        }
+
+        .mentor-info .role {
+            font-size: 8.5pt;
+            font-weight: 700;
+            color: #4f46e5;
+            margin-bottom: 6px;
+        }
+
+        .mentor-info .bio {
+            font-size: 8pt;
+            color: #475569;
+            line-height: 1.4;
+        }
+
+        /* Next Steps Callout */
+        .cta-box {
+            background: linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 18px 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 8px;
+        }
+
+        .cta-box h3 {
+            color: #ffffff;
+            font-size: 13pt;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .cta-box p {
+            color: #cbd5e1;
+            font-size: 8.5pt;
+            max-width: 420px;
+            line-height: 1.35;
+        }
+
+        .cta-contacts {
+            text-align: right;
+            font-size: 8.5pt;
+        }
+
+        .cta-contacts a {
+            color: #a5b4fc;
+            text-decoration: none;
+            font-weight: 700;
+            display: block;
+            margin-top: 3px;
+        }
+
+        .cta-contacts a:hover {
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===================================================================
+         PAGE 1: COVER & EXECUTIVE OVERVIEW
+         =================================================================== -->
+    <div class="page">
+        <div class="page-header">
+            <div class="brand">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                AI With Vanshika
+            </div>
+            <div>Official Syllabus & Program Guide</div>
+        </div>
+
+        <div class="cover-wrap">
+            <div>
+                <div class="cover-badge">★ Comprehensive 9-Month Immersion Track</div>
+                <h1 class="cover-title">
+                    Master <span>AI, Machine Learning & Autonomous Agents</span>
+                </h1>
+                <p class="cover-sub">
+                    A rigorous, 36-week end-to-end curriculum designed to transform beginners and engineers into capable AI builders. 100% practical, live 1-on-1 guided, and focused on production-grade systems.
+                </p>
+
+                <!-- Program Specs Highlights -->
+                <div class="program-highlights">
+                    <div class="highlight-card">
+                        <div class="num">9 Months</div>
+                        <div class="lbl">36 Structured Weeks</div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="num">180+ Hrs</div>
+                        <div class="lbl">Live Sessions & Labs</div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="num">9 Projects</div>
+                        <div class="lbl">Live Production Deployed</div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="num">1-on-1</div>
+                        <div class="lbl">Code Review & Mentorship</div>
+                    </div>
+                </div>
+
+                <!-- 4 Phases High-Level Summary -->
+                <div class="curriculum-phases-preview">
+                    <div class="preview-heading">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#818cf8" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        Curriculum Architecture at a Glance
+                    </div>
+                    <div class="preview-grid">
+                        <div class="preview-item">
+                            <div class="phase-tag">Phase 1 · Months 1 – 2</div>
+                            <div class="phase-name">Python & Data Engineering</div>
+                            <div class="phase-desc">Modern Python 3.12, OOP, Vector Math, NumPy, Pandas, Data Pipelines & EDA.</div>
+                        </div>
+                        <div class="preview-item">
+                            <div class="phase-tag">Phase 2 · Months 3 – 5</div>
+                            <div class="phase-name">ML, Deep Learning & Vision</div>
+                            <div class="phase-desc">Scikit-Learn, PyTorch, Neural Nets, CNNs, YOLOv8 Vision & Attention Transformers.</div>
+                        </div>
+                        <div class="preview-item">
+                            <div class="phase-tag">Phase 3 · Months 6 – 7</div>
+                            <div class="phase-name">Generative AI & Advanced RAG</div>
+                            <div class="phase-desc">LLM APIs, Prompt Engineering, Vector Databases, Semantic Search & Enterprise RAG.</div>
+                        </div>
+                        <div class="preview-item">
+                            <div class="phase-tag">Phase 4 · Months 8 – 9</div>
+                            <div class="phase-name">Autonomous Agents & MLOps</div>
+                            <div class="phase-desc">LangGraph, Multi-Agent Crews, LLM Fine-Tuning, Docker, FastAPI & Cloud Serving.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 Pillars of Learning -->
+                <div class="pillars-row">
+                    <div class="pillar-box">
+                        <h4>Zero Pre-Recorded Fluff</h4>
+                        <p>Every session is live with Vanshika. Real-time Q&A, active coding walkthroughs, and instant clarification.</p>
+                    </div>
+                    <div class="pillar-box">
+                        <h4>Personal GitHub Audits</h4>
+                        <p>We review your code line-by-line. Clean code standards, type hints, error handling, and architecture audits.</p>
+                    </div>
+                    <div class="pillar-box">
+                        <h4>Capstone Portfolio</h4>
+                        <p>Build 9 production-grade applications running on live domains to prove competence to employers and clients.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>© AI With Vanshika · Comprehensive 9-Month Syllabus</span>
+            <span>Page 1 of 6</span>
+            <a href="https://aiwithvanshika.com">aiwithvanshika.com</a>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+         PAGE 2: PHASE 1 (MONTHS 1 & 2) – PYTHON & DATA FOUNDATIONS
+         =================================================================== -->
+    <div class="page">
+        <div class="page-header">
+            <div class="brand">AI With Vanshika · Syllabus</div>
+            <div>Phase 1: Foundations & Data Science (Weeks 1 – 8)</div>
+        </div>
+
+        <div>
+            <div style="margin-bottom: 12px;">
+                <span style="font-size: 8pt; font-weight: 800; color: #4f46e5; text-transform: uppercase; letter-spacing: 0.05em;">Phase 1 Roadmap</span>
+                <h2 style="font-size: 14pt; color: #0f172a; margin-top: 2px;">Python Engineering & Scientific Data Foundations</h2>
+                <p style="font-size: 8.5pt; color: #475569; margin-top: 3px;">
+                    Establish deep programming rigor. Transition from writing basic scripts to engineering modular, robust, object-oriented software capable of processing large datasets.
+                </p>
+            </div>
+
+            <!-- Month 1 -->
+            <div class="module-card">
+                <div class="module-header">
+                    <div class="title-wrap">
+                        <span class="month-pill">Month 1</span>
+                        <h3 class="module-title">Modern Python Mastery & Developer Tooling</h3>
+                    </div>
+                    <span class="module-weeks-badge">Weeks 1 – 4 · 20 Live Sessions</span>
+                </div>
+                <div class="module-body">
+                    <ul class="weeks-list">
+                        <li class="week-item"><strong>Week 1 · Python 3.12 Core & Memory:</strong> Mutable vs immutable types, references, type hinting (PEP 484), scopes, and execution mechanics.</li>
+                        <li class="week-item"><strong>Week 2 · Functional Paradigms:</strong> List/dict comprehensions, lambdas, generators, iterators, `itertools`, and custom context managers (`with`).</li>
+                        <li class="week-item"><strong>Week 3 · Object-Oriented Architecture:</strong> Classes, inheritance, encapsulation, dunder methods (`__call__`, `__repr__`), and SOLID principles.</li>
+                        <li class="week-item"><strong>Week 4 · Production Tooling:</strong> Virtual environments (`venv`, `poetry`), package management, Git/GitHub branches, and testing with `pytest`.</li>
+                    </ul>
+                    <div class="module-project">
+                        <div>
+                            <div class="proj-title">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                Milestone Project #1: Autonomous Data Extraction & CLI Pipeline
+                            </div>
+                            <div class="proj-desc">A production-grade Python CLI tool with custom context managers, type validation, multithreaded web scrapers, and 100% pytest test coverage.</div>
+                        </div>
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">Python 3.12</span>
+                            <span class="tech-pill">Pytest</span>
+                            <span class="tech-pill">OOP</span>
+                            <span class="tech-pill">Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Month 2 -->
+            <div class="module-card">
+                <div class="module-header">
+                    <div class="title-wrap">
+                        <span class="month-pill">Month 2</span>
+                        <h3 class="module-title">Scientific Computing, Matrix Math & Exploratory Data Analysis</h3>
+                    </div>
+                    <span class="module-weeks-badge">Weeks 5 – 8 · 20 Live Sessions</span>
+                </div>
+                <div class="module-body">
+                    <ul class="weeks-list">
+                        <li class="week-item"><strong>Week 5 · Vectorized Computing with NumPy:</strong> N-dimensional arrays, vectorization, broadcasting rules, matrix math, dot products, and linear algebra.</li>
+                        <li class="week-item"><strong>Week 6 · Data Wrangling with Pandas & Polars:</strong> High-speed filtering, merging, group-by aggregations, time-series transformations, and missing data imputation.</li>
+                        <li class="week-item"><strong>Week 7 · Statistical Visualization:</strong> Publication-quality charts using Matplotlib, Seaborn, and interactive multi-variable visualizations with Plotly.</li>
+                        <li class="week-item"><strong>Week 8 · Applied Statistics for AI:</strong> Normal distributions, central limit theorem, z-scores, hypothesis testing, p-values, and correlation coefficients.</li>
+                    </ul>
+                    <div class="module-project">
+                        <div>
+                            <div class="proj-title">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                Milestone Project #2: Interactive Financial & Market Trend EDA Dashboard
+                            </div>
+                            <div class="proj-desc">An interactive Streamlit web dashboard analyzing multi-year time-series financial metrics with dynamic forecasting and hypothesis validation.</div>
+                        </div>
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">NumPy</span>
+                            <span class="tech-pill">Pandas</span>
+                            <span class="tech-pill">Plotly</span>
+                            <span class="tech-pill">Streamlit</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Learning Outcomes Box -->
+            <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px 14px; margin-top: 6px;">
+                <h4 style="font-size: 8.5pt; font-weight: 800; color: #0f172a; margin-bottom: 4px;">Phase 1 Competencies Gained</h4>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; font-size: 7.5pt; color: #475569;">
+                    <div>✓ Write clean, idiomatic, PEP8-compliant Python</div>
+                    <div>✓ Manipulate million-row datasets in milliseconds</div>
+                    <div>✓ Formulate and test statistical hypotheses</div>
+                    <div>✓ Architect reusable object-oriented classes</div>
+                    <div>✓ Build interactive analytical web apps in Streamlit</div>
+                    <div>✓ Maintain professional Git & GitHub repositories</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>© AI With Vanshika · Comprehensive 9-Month Syllabus</span>
+            <span>Page 2 of 6</span>
+            <a href="https://aiwithvanshika.com">aiwithvanshika.com</a>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+         PAGE 3: PHASE 2 (MONTHS 3, 4 & 5) – MACHINE LEARNING & DEEP LEARNING
+         =================================================================== -->
+    <div class="page">
+        <div class="page-header">
+            <div class="brand">AI With Vanshika · Syllabus</div>
+            <div>Phase 2: Classical ML & Deep Learning (Weeks 9 – 20)</div>
+        </div>
+
+        <div>
+            <div style="margin-bottom: 12px;">
+                <span style="font-size: 8pt; font-weight: 800; color: #4f46e5; text-transform: uppercase; letter-spacing: 0.05em;">Phase 2 Roadmap</span>
+                <h2 style="font-size: 14pt; color: #0f172a; margin-top: 2px;">Applied Machine Learning, PyTorch & Computer Vision</h2>
+                <p style="font-size: 8.5pt; color: #475569; margin-top: 3px;">
+                    Understand algorithms mathematically, implement them from scratch, and master modern deep neural networks with PyTorch for tabular data, images, and sequence modeling.
+                </p>
+            </div>
+
+            <!-- Month 3 -->
+            <div class="module-card">
+                <div class="module-header">
+                    <div class="title-wrap">
+                        <span class="month-pill">Month 3</span>
+                        <h3 class="module-title">Classical Machine Learning & Gradient Boosting</h3>
+                    </div>
+                    <span class="module-weeks-badge">Weeks 9 – 12 · 20 Live Sessions</span>
+                </div>
+                <div class="module-body">
+                    <ul class="weeks-list">
+                        <li class="week-item"><strong>Week 9 · Supervised Regression:</strong> Ordinary least squares, cost functions, gradient descent mechanics, Ridge, Lasso, and ElasticNet regularization.</li>
+                        <li class="week-item"><strong>Week 10 · Classification Systems:</strong> Logistic regression, decision trees, entropy/Gini index, random forest ensembles, and SVM margins.</li>
+                        <li class="week-item"><strong>Week 11 · Gradient Boosting Mastery:</strong> XGBoost, LightGBM, CatBoost algorithms, feature importance, and automated tuning with Optuna.</li>
+                        <li class="week-item"><strong>Week 12 · Unsupervised Learning:</strong> K-Means clustering, DBSCAN, hierarchical clustering, and PCA dimensionality reduction.</li>
+                    </ul>
+                    <div class="module-project">
+                        <div>
+                            <div class="proj-title">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                Milestone Project #3: High-Frequency Banking Fraud & Risk Engine
+                            </div>
+                            <div class="proj-desc">An automated fraud detection microservice achieving 99.2% recall with CatBoost, SMOTE balance handling, and sub-second inference latency.</div>
+                        </div>
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">Scikit-Learn</span>
+                            <span class="tech-pill">XGBoost</span>
+                            <span class="tech-pill">CatBoost</span>
+                            <span class="tech-pill">Optuna</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Month 4 -->
+            <div class="module-card">
+                <div class="module-header">
+                    <div class="title-wrap">
+                        <span class="month-pill">Month 4</span>
+                        <h3 class="module-title">Deep Learning Foundations with PyTorch</h3>
+                    </div>
+                    <span class="module-weeks-badge">Weeks 13 – 16 · 20 Live Sessions</span>
+                </div>
+                <div class="module-body">
+                    <ul class="weeks-list">
+                        <li class="week-item"><strong>Week 13 · Neural Network Anatomy:</strong> Artificial neurons, feedforward layers, activation functions (ReLU, GELU, LeakyReLU), and backpropagation.</li>
+                        <li class="week-item"><strong>Week 14 · PyTorch Core Mechanics:</strong> Dynamic computation graphs, autograd, building modular networks with `torch.nn.Module`, and custom `DataLoader`.</li>
+                        <li class="week-item"><strong>Week 15 · Optimization Strategies:</strong> Stochastic Gradient Descent, AdamW, learning rate warmups/schedulers, batch normalization, and dropout.</li>
+                        <li class="week-item"><strong>Week 16 · MLOps & Experiment Tracking:</strong> Training loops, checkpointing, validation metrics, and experiment tracking with Weights & Biases (WandB).</li>
+                    </ul>
+                    <div class="module-project">
+                        <div>
+                            <div class="proj-title">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                Milestone Project #4: Deep Neural Churn & Customer Lifetime Value Predictor
+                            </div>
+                            <div class="proj-desc">A deep MLP trained on PyTorch predicting customer behavior with real-time WandB loss tracking, hyperparameter sweeps, and artifact versioning.</div>
+                        </div>
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">PyTorch</span>
+                            <span class="tech-pill">Autograd</span>
+                            <span class="tech-pill">Weights & Biases</span>
+                            <span class="tech-pill">CUDA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Month 5 -->
+            <div class="module-card">
+                <div class="module-header">
+                    <div class="title-wrap">
+                        <span class="month-pill">Month 5</span>
+                        <h3 class="module-title">Computer Vision, CNNs & Sequence Attention</h3>
+                    </div>
+                    <span class="module-weeks-badge">Weeks 17 – 20 · 20 Live Sessions</span>
+                </div>
+                <div class="module-body">
+                    <ul class="weeks-list">
+                        <li class="week-item"><strong>Week 17 · Convolutional Neural Networks:</strong> 2D convolutions, pooling, residual skip connections (ResNet, EfficientNet architectures).</li>
+                        <li class="week-item"><strong>Week 18 · Vision Transfer Learning & YOLO:</strong> Fine-tuning pretrained backbones, data augmentation with Albumentations, and real-time detection with YOLOv8.</li>
+                        <li class="week-item"><strong>Week 19 · Sequence Models & Word Embeddings:</strong> Word2Vec, GloVe, recurrent networks (RNN, LSTM, GRU), and vanishing gradient mitigations.</li>
+                        <li class="week-item"><strong>Week 20 · The Attention Mechanism:</strong> Scaled dot-product attention, query-key-value vectors, multi-head self-attention, and positional embeddings.</li>
+                    </ul>
+                    <div class="module-project">
+                        <div>
+                            <div class="proj-title">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                Milestone Project #5: Real-Time Multi-Object Surveillance Detection Engine
+                            </div>
+                            <div class="proj-desc">An edge-capable video processing pipeline identifying vehicles, pedestrians, and safety hazards at 35+ FPS using fine-tuned YOLOv8 and PyTorch.</div>
+                        </div>
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">YOLOv8</span>
+                            <span class="tech-pill">OpenCV</span>
+                            <span class="tech-pill">TorchVision</span>
+                            <span class="tech-pill">Self-Attention</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>© AI With Vanshika · Comprehensive 9-Month Syllabus</span>
+            <span>Page 3 of 6</span>
+            <a href="https://aiwithvanshika.com">aiwithvanshika.com</a>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+         PAGE 4: PHASE 3 (MONTHS 6 & 7) – GENERATIVE AI & ADVANCED RAG
+         =================================================================== -->
+    <div class="page">
+        <div class="page-header">
+            <div class="brand">AI With Vanshika · Syllabus</div>
+            <div>Phase 3: Generative AI, LLMs & Advanced RAG (Weeks 21 – 28)</div>
+        </div>
+
+        <div>
+            <div style="margin-bottom: 12px;">
+                <span style="font-size: 8pt; font-weight: 800; color: #4f46e5; text-transform: uppercase; letter-spacing: 0.05em;">Phase 3 Roadmap</span>
+                <h2 style="font-size: 14pt; color: #0f172a; margin-top: 2px;">Generative AI, Large Language Models & Enterprise RAG</h2>
+                <p style="font-size: 8.5pt; color: #475569; margin-top: 3px;">
+                    Harness modern generative models. Move beyond superficial prompts to building industrial-grade Retrieval-Augmented Generation (RAG) platforms with vector databases, hybrid search, and automated evaluations.
+                </p>
+            </div>
+
+            <!-- Month 6 -->
+            <div class="module-card">
+                <div class="module-header">
+                    <div class="title-wrap">
+                        <span class="month-pill">Month 6</span>
+                        <h3 class="module-title">Transformer Architectures, Prompting & Vector Databases</h3>
+                    </div>
+                    <span class="module-weeks-badge">Weeks 21 – 24 · 20 Live Sessions</span>
+                </div>
+                <div class="module-body">
+                    <ul class="weeks-list">
+                        <li class="week-item"><strong>Week 21 · Transformer Anatomy Deep-Dive:</strong> Encoder vs decoder-only models (GPT-4o, Claude 3.5, Gemini, LLaMA-3), tokenization mechanics, and context windows.</li>
+                        <li class="week-item"><strong>Week 22 · Advanced Prompt Engineering:</strong> Few-shot in-context learning, Chain-of-Thought (CoT), ReAct prompting, and Pydantic structured output enforcement.</li>
+                        <li class="week-item"><strong>Week 23 · Modern LLM API Integration:</strong> Streaming completions, asynchronous SDK calls, OpenAI function calling, and local execution with Ollama & vLLM.</li>
+                        <li class="week-item"><strong>Week 24 · Vector Embeddings & Vector DBs:</strong> Dense vector spaces, cosine similarity vs dot product, indexing (HNSW, IVF), ChromaDB, Pinecone, and Qdrant.</li>
+                    </ul>
+                    <div class="module-project">
+                        <div>
+                            <div class="proj-title">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                Milestone Project #6: Multimodal Enterprise Document Copilot
+                            </div>
+                            <div class="proj-desc">A full-stack AI assistant capable of processing complex multimodal inputs (PDFs, spreadsheets, images) with streaming responses and structured JSON outputs.</div>
+                        </div>
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">OpenAI / Gemini</span>
+                            <span class="tech-pill">ChromaDB</span>
+                            <span class="tech-pill">Pydantic</span>
+                            <span class="tech-pill">Ollama</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Month 7 -->
+            <div class="module-card">
+                <div class="module-header">
+                    <div class="title-wrap">
+                        <span class="month-pill">Month 7</span>
+                        <h3 class="module-title">Production-Grade Retrieval-Augmented Generation (RAG)</h3>
+                    </div>
+                    <span class="module-weeks-badge">Weeks 25 – 28 · 20 Live Sessions</span>
+                </div>
+                <div class="module-body">
+                    <ul class="weeks-list">
+                        <li class="week-item"><strong>Week 25 · Advanced Ingestion & Chunking:</strong> Semantic chunking, sliding windows, hierarchical parent-child document relationships, and metadata enrichment.</li>
+                        <li class="week-item"><strong>Week 26 · Hybrid Search & Re-ranking:</strong> Combining BM25 lexical keyword search with dense vector embeddings; Cross-Encoder and Cohere re-ranking algorithms.</li>
+                        <li class="week-item"><strong>Week 27 · Advanced Query Strategies:</strong> Multi-query expansion, Sub-question decomposition, Hypothetical Document Embeddings (HyDE), and semantic routing with LangChain.</li>
+                        <li class="week-item"><strong>Week 28 · RAG Evaluation & Benchmarking:</strong> Automated evaluation pipelines measuring faithfulness, answer relevance, and context recall using Ragas and TruLens.</li>
+                    </ul>
+                    <div class="module-project">
+                        <div>
+                            <div class="proj-title">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                Milestone Project #7: Enterprise RAG Platform with Source Citations & Evals
+                            </div>
+                            <div class="proj-desc">An enterprise knowledge base search engine featuring hybrid BM25 + dense retrieval, re-ranking, verifiable source citations, and verified 92%+ Ragas faithfulness score.</div>
+                        </div>
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">LangChain</span>
+                            <span class="tech-pill">LlamaIndex</span>
+                            <span class="tech-pill">Cohere Re-rank</span>
+                            <span class="tech-pill">Ragas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tech Callout Row -->
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 8px;">
+                <div style="background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 10px 12px;">
+                    <div style="font-weight: 800; font-size: 8pt; color: #3730a3; margin-bottom: 2px;">⚡ ZERO HALLUCINATION ARCHITECTURE</div>
+                    <p style="font-size: 7.5pt; color: #4338ca; line-height: 1.35;">Learn how top engineering teams prevent hallucinations using strict citation grounding, confidence thresholds, and guardrails.</p>
+                </div>
+                <div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 10px 12px;">
+                    <div style="font-weight: 800; font-size: 8pt; color: #166534; margin-bottom: 2px;">🛡️ EVALUATION-DRIVEN DEVELOPMENT</div>
+                    <p style="font-size: 7.5pt; color: #15803d; line-height: 1.35;">Never deploy blind. Benchmark your AI pipelines objectively with synthetic test data sets and automated CI/CD eval gates.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>© AI With Vanshika · Comprehensive 9-Month Syllabus</span>
+            <span>Page 4 of 6</span>
+            <a href="https://aiwithvanshika.com">aiwithvanshika.com</a>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+         PAGE 5: PHASE 4 (MONTHS 8 & 9) – AUTONOMOUS AGENTS & MLOPS
+         =================================================================== -->
+    <div class="page">
+        <div class="page-header">
+            <div class="brand">AI With Vanshika · Syllabus</div>
+            <div>Phase 4: Autonomous Agents, Fine-Tuning & MLOps (Weeks 29 – 36)</div>
+        </div>
+
+        <div>
+            <div style="margin-bottom: 12px;">
+                <span style="font-size: 8pt; font-weight: 800; color: #4f46e5; text-transform: uppercase; letter-spacing: 0.05em;">Phase 4 Roadmap</span>
+                <h2 style="font-size: 14pt; color: #0f172a; margin-top: 2px;">Autonomous Multi-Agent Systems, Fine-Tuning & Production Deployment</h2>
+                <p style="font-size: 8.5pt; color: #475569; margin-top: 3px;">
+                    The frontier of modern AI engineering: build self-correcting multi-agent graphs, fine-tune open-weights models, package via Docker, and serve with low-latency APIs.
+                </p>
+            </div>
+
+            <!-- Month 8 -->
+            <div class="module-card">
+                <div class="module-header">
+                    <div class="title-wrap">
+                        <span class="month-pill">Month 8</span>
+                        <h3 class="module-title">Multi-Agent Systems (LangGraph & CrewAI) & LLM Fine-Tuning</h3>
+                    </div>
+                    <span class="module-weeks-badge">Weeks 29 – 32 · 20 Live Sessions</span>
+                </div>
+                <div class="module-body">
+                    <ul class="weeks-list">
+                        <li class="week-item"><strong>Week 29 · Agent Theory & Tool-Calling:</strong> Perception-action loops, short/long-term memory architectures, state schemas, and function execution.</li>
+                        <li class="week-item"><strong>Week 30 · Stateful Graphs with LangGraph:</strong> Nodes, conditional edges, cyclic loops, human-in-the-loop approvals, checkpointing, and time-travel debugging.</li>
+                        <li class="week-item"><strong>Week 31 · Collaborative Crews with CrewAI:</strong> Role playing, hierarchical process managers, task delegation, and cross-agent communication protocols.</li>
+                        <li class="week-item"><strong>Week 32 · Parameter-Efficient Fine-Tuning (PEFT):</strong> LoRA, QLoRA, dataset curation, Hugging Face TRL, and 4-bit quantization with Unsloth.</li>
+                    </ul>
+                    <div class="module-project">
+                        <div>
+                            <div class="proj-title">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                Milestone Project #8: Autonomous Multi-Agent Market & Research Crew
+                            </div>
+                            <div class="proj-desc">A team of 3 collaborating LangGraph agents: Web Researcher, Data Analyst, and Report Writer that autonomously produces executive PDF summaries.</div>
+                        </div>
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">LangGraph</span>
+                            <span class="tech-pill">CrewAI</span>
+                            <span class="tech-pill">LoRA / QLoRA</span>
+                            <span class="tech-pill">Unsloth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Month 9 -->
+            <div class="module-card">
+                <div class="module-header">
+                    <div class="title-wrap">
+                        <span class="month-pill">Month 9</span>
+                        <h3 class="module-title">Production MLOps, System Architecture & Grand Capstone</h3>
+                    </div>
+                    <span class="module-weeks-badge">Weeks 33 – 36 · 20 Live Sessions</span>
+                </div>
+                <div class="module-body">
+                    <ul class="weeks-list">
+                        <li class="week-item"><strong>Week 33 · High-Performance API Engineering:</strong> FastAPI async endpoints, streaming SSE responses, rate limiting, and Pydantic validation schemas.</li>
+                        <li class="week-item"><strong>Week 34 · Containerization & Serving:</strong> Dockerizing AI apps, multi-stage builds, GPU container runtimes, and local inference with vLLM / Ollama.</li>
+                        <li class="week-item"><strong>Week 35 · Observability & Guardrails:</strong> Distributed tracing with Langfuse / LangSmith, cost tracking, latency monitoring, and Guardrails AI safety filters.</li>
+                        <li class="week-item"><strong>Week 36 · Grand Capstone & Career Acceleration:</strong> End-to-end cloud deployment, portfolio presentation, GitHub code reviews, and mock AI engineering interviews.</li>
+                    </ul>
+                    <div class="module-project" style="background: #fdf4ff; border-color: #f0abfc;">
+                        <div>
+                            <div class="proj-title" style="color: #86198f;">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                Milestone Project #9: Grand Capstone — Production Multi-Agent Cloud Platform
+                            </div>
+                            <div class="proj-desc" style="color: #a21caf;">A full-stack, enterprise-grade AI SaaS running live on a custom domain with Docker, FastAPI backend, LangGraph agent workflows, and Langfuse tracing.</div>
+                        </div>
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">Docker</span>
+                            <span class="tech-pill">FastAPI</span>
+                            <span class="tech-pill">Langfuse</span>
+                            <span class="tech-pill">Cloud Host</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Graduation Badge Box -->
+            <div style="background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%); border: 1.5px solid #c7d2fe; border-radius: 10px; padding: 12px 16px; margin-top: 8px;">
+                <h4 style="font-size: 9pt; font-weight: 800; color: #312e81; margin-bottom: 3px;">🎓 Capstone Graduation Deliverables</h4>
+                <p style="font-size: 8pt; color: #4338ca; line-height: 1.4;">
+                    Upon completing Month 9, you will possess a verified public GitHub portfolio of 9 production-grade AI repositories, live deployed web applications, and direct career transition guidance from Vanshika.
+                </p>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>© AI With Vanshika · Comprehensive 9-Month Syllabus</span>
+            <span>Page 5 of 6</span>
+            <a href="https://aiwithvanshika.com">aiwithvanshika.com</a>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+         PAGE 6: 360° TECH STACK, MENTOR PROFILE & NEXT STEPS
+         =================================================================== -->
+    <div class="page">
+        <div class="page-header">
+            <div class="brand">AI With Vanshika · Syllabus</div>
+            <div>Tech Stack Matrix, Mentor Profile & Enrollment</div>
+        </div>
+
+        <div>
+            <!-- Tech Stack Section -->
+            <div style="margin-bottom: 12px;">
+                <span style="font-size: 8pt; font-weight: 800; color: #4f46e5; text-transform: uppercase; letter-spacing: 0.05em;">360° Industry Ecosystem</span>
+                <h2 style="font-size: 13pt; color: #0f172a; margin-top: 2px;">Technologies, Libraries & Frameworks Mastered</h2>
+            </div>
+
+            <div class="tech-matrix">
+                <div class="tech-category">
+                    <h4>Core Languages & Math</h4>
+                    <div class="badges">
+                        <span class="tech-badge">Python 3.12</span>
+                        <span class="tech-badge">NumPy</span>
+                        <span class="tech-badge">Pandas</span>
+                        <span class="tech-badge">Polars</span>
+                        <span class="tech-badge">SciPy</span>
+                        <span class="tech-badge">Linear Algebra</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>Classical Machine Learning</h4>
+                    <div class="badges">
+                        <span class="tech-badge">Scikit-Learn</span>
+                        <span class="tech-badge">XGBoost</span>
+                        <span class="tech-badge">LightGBM</span>
+                        <span class="tech-badge">CatBoost</span>
+                        <span class="tech-badge">Optuna</span>
+                        <span class="tech-badge">Imbalanced-Learn</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>Deep Learning & Vision</h4>
+                    <div class="badges">
+                        <span class="tech-badge">PyTorch</span>
+                        <span class="tech-badge">TorchVision</span>
+                        <span class="tech-badge">CUDA</span>
+                        <span class="tech-badge">YOLOv8</span>
+                        <span class="tech-badge">OpenCV</span>
+                        <span class="tech-badge">Albumentations</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>Generative AI & LLMs</h4>
+                    <div class="badges">
+                        <span class="tech-badge">OpenAI GPT-4o</span>
+                        <span class="tech-badge">Claude 3.5</span>
+                        <span class="tech-badge">Google Gemini</span>
+                        <span class="tech-badge">Hugging Face</span>
+                        <span class="tech-badge">Ollama</span>
+                        <span class="tech-badge">vLLM</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>Vector DBs & RAG</h4>
+                    <div class="badges">
+                        <span class="tech-badge">ChromaDB</span>
+                        <span class="tech-badge">Pinecone</span>
+                        <span class="tech-badge">Qdrant</span>
+                        <span class="tech-badge">LangChain</span>
+                        <span class="tech-badge">LlamaIndex</span>
+                        <span class="tech-badge">Ragas Evals</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>Agents & Production MLOps</h4>
+                    <div class="badges">
+                        <span class="tech-badge">LangGraph</span>
+                        <span class="tech-badge">CrewAI</span>
+                        <span class="tech-badge">FastAPI</span>
+                        <span class="tech-badge">Docker</span>
+                        <span class="tech-badge">Langfuse</span>
+                        <span class="tech-badge">Unsloth LoRA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mentor Profile -->
+            <div class="mentor-box">
+                <img src="assets/my-profile/pp1_web.jpg" onerror="this.src='assets/my-profile/pp1.png'" alt="Vanshika Garg" class="mentor-avatar" />
+                <div class="mentor-info">
+                    <h3>Vanshika Garg</h3>
+                    <div class="role">Software Engineer (5+ Yrs Experience) • AI, ML & Python Mentor</div>
+                    <p class="bio">
+                        "Most learners fail not because they lack motivation, but because they are overwhelmed by scattered tutorials with zero feedback. In this 9-month program, I walk with you step by step — reviewing your GitHub commits, debugging live errors with you, and building production-grade AI systems that get noticed."
+                    </p>
+                </div>
+            </div>
+
+            <!-- Enrollment Steps Grid -->
+            <div style="background: #f8fafc; border: 1.2px solid #e2e8f0; border-radius: 12px; padding: 12px 16px; margin-bottom: 12px;">
+                <div style="font-size: 8pt; font-weight: 800; color: #4f46e5; text-transform: uppercase; margin-bottom: 8px;">How Enrollment Works</div>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; font-size: 8pt;">
+                    <div>
+                        <strong style="color: #0f172a; display: block; margin-bottom: 2px;">Step 1: Free Discussion</strong>
+                        <span style="color: #64748b; line-height: 1.35;">Book a 20-minute 1-on-1 call with Vanshika to assess your goals, technical background, and timeline.</span>
+                    </div>
+                    <div>
+                        <strong style="color: #0f172a; display: block; margin-bottom: 2px;">Step 2: Custom Milestone Plan</strong>
+                        <span style="color: #64748b; line-height: 1.35;">Receive your tailored learning roadmap, schedule options (evening/weekend), and onboarding setup guide.</span>
+                    </div>
+                    <div>
+                        <strong style="color: #0f172a; display: block; margin-bottom: 2px;">Step 3: Begin Live Mentorship</strong>
+                        <span style="color: #64748b; line-height: 1.35;">Join the live interactive batch, private Discord community, and start Month 1 hands-on coding immediately.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Next Steps Callout (NO FEES INCLUDED) -->
+            <div class="cta-box">
+                <div>
+                    <h3>Ready to Begin Your AI Journey?</h3>
+                    <p>
+                        Book a free 1-on-1 consultation session directly with Vanshika to discuss batch start dates, prerequisites, and program details.
+                    </p>
+                </div>
+                <div class="cta-contacts">
+                    <span style="color: #94a3b8; font-size: 7.5pt; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Direct Mentor Contact</span>
+                    <a href="https://wa.me/918448168576">💬 WhatsApp: +91 84481 68576</a>
+                    <a href="tel:+918448168576">📞 Call: +91 84481 68576</a>
+                    <a href="mailto:aiwithvanshika@gmail.com">✉️ aiwithvanshika@gmail.com</a>
+                    <a href="https://aiwithvanshika.com">🌐 aiwithvanshika.com</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-footer">
+            <span>© AI With Vanshika · Comprehensive 9-Month Syllabus</span>
+            <span>Page 6 of 6</span>
+            <a href="https://aiwithvanshika.com">aiwithvanshika.com</a>
+        </div>
+    </div>
+
+</body>
+</html>
